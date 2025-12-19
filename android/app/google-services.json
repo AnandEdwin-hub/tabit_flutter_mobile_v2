@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "596909683034",
+    "project_id": "tabit-prod",
+    "storage_bucket": "tabit-prod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:596909683034:android:950c8011cd6f907bd88363",
+        "android_client_info": {
+          "package_name": "com.example.tabit_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeJfLbMPHJXbK0wcRHDXm661lBMIjKnJY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
